@@ -437,6 +437,7 @@ public:
 
         set_build_field(env_, build_cls, "MANUFACTURER", g_target_mfr);
         set_build_field(env_, build_cls, "MANUFACTURER_FOR_ATTESTATION", g_target_mfr);
+        set_build_field(env_, build_cls, "MODEL", "SM-S901B");
         env_->DeleteLocalRef(build_cls);
     }
 
